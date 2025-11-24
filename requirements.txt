@@ -1,0 +1,9 @@
+flask==3.0.0
+flask-cors==4.0.0
+ultralytics==8.3.0
+opencv-python==4.10.0.84
+numpy==1.26.4
+Pillow==10.4.0
+torch==2.1.0
+torchvision==0.16.0
+requests==2.31.0
